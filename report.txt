@@ -1,0 +1,44 @@
+============================================================
+  FILE INTEGRITY MONITOR — CHECK FOR CHANGES
+============================================================
+  Directory : D:\PYTHON\test_dir
+  Algorithm : SHA256
+  Baseline  : fim_baseline.json  (created 2026-04-10T09:47:07.320526+00:00)
+------------------------------------------------------------
+Scanning current files …
+
+[ERROR] Directory not found: D:\PYTHON\test_dir
+============================================================
+  FILE INTEGRITY MONITOR — CHECK FOR CHANGES
+============================================================
+  Directory : D:\PYTHON\test_folder
+  Algorithm : SHA256
+  Baseline  : fim_baseline.json  (created 2026-04-10T09:47:07.320526+00:00)
+------------------------------------------------------------
+Scanning current files …
+
+  ⚠  2 change(s) detected!
+
+  MODIFIED  (1 file(s))
+  -------------------------------------------------------
+    ~ file1.txt
+        Baseline hash : acebce110209feec539a0293634dc7f8f4aa101d0adecd4328ff81f27afaee09
+        Current hash  : 17944eb2147e0c434b521b75233be0c540cc490df41375f7780d8547db624e9d
+        Size          : 16 B  →  14 B
+        Last modified : 2026-04-10T09:48:21.116241+00:00
+
+  NEW FILES (1 file(s))
+  -------------------------------------------------------
+    + new_file.txt
+        Hash          : 7cd3b5e34bf3118d8f4ad0d215cb940df6dc9fa61783193e99c7bd952f421b48
+        Size          : 12 B
+        Last modified : 2026-04-10T09:48:49.145289+00:00
+
+------------------------------------------------------------
+  Scanned      : 4 file(s)
+  Baseline had : 3 file(s)
+  Modified     : 1
+  New          : 1
+  Deleted      : 0
+  Checked at   : 2026-04-10T09:50:19.726870+00:00
+============================================================

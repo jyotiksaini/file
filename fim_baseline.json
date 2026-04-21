@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "directory": "D:\\PYTHON\\test_folder",
+    "algorithm": "sha256",
+    "created_at": "2026-04-10T09:47:07.320526+00:00",
+    "file_count": 3
+  },
+  "files": {
+    "config.cfg": {
+      "hash": "db542a23b8280eb5c6af1851cbd225fb7501298f1e80f152646c0e634aeaf0dc",
+      "size_bytes": 16,
+      "modified_at": "2026-04-10T09:24:37.181543+00:00"
+    },
+    "file1.txt": {
+      "hash": "acebce110209feec539a0293634dc7f8f4aa101d0adecd4328ff81f27afaee09",
+      "size_bytes": 16,
+      "modified_at": "2026-04-10T09:24:11.547611+00:00"
+    },
+    "subdir\\Nested file.txt": {
+      "hash": "04978d27699a857a8b55b96cad1010b8780705b773d5974b14794457057f09d6",
+      "size_bytes": 13,
+      "modified_at": "2026-04-10T09:45:37.792511+00:00"
+    }
+  }
+}
